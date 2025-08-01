@@ -1,0 +1,4 @@
+node_modules
+.env
+firebase-admin-servicekey.json
+.vercel
